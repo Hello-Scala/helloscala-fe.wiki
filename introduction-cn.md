@@ -7,7 +7,7 @@
 3. [site.helloscala.com](https://site.helloscala.com)
 
 
-# Introduce of www.helloscala.com
+# www.helloscala.com 项目介绍
 www.helloscala.com 是一个为了分享Web开发技术的博客平台，Scala是我们正在学习并实践的语言之一。
 我们更熟悉Java相关技术栈，包括：Spring boot, MyBatis, Spring-boot-data等。
 这也是为什么我们使用这些技术栈来构建我们的后端服务。
@@ -23,8 +23,8 @@ www.helloscala.com 是一个为了分享Web开发技术的博客平台，Scala�
 
 ````
 
-# Getting Start
-### Start project
+# 项目上手
+### 项目启动
 1. 使用WebStorm或VisualStudio打开项目.
 2. 执行 `pnpm install` 以安装相关依赖
 2. 执行 `pnpm run dev` 以开发模式启动项目
